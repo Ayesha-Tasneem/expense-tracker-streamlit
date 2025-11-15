@@ -1,0 +1,19 @@
+{
+  "currency": "$",
+  "categories": [
+    "Food",
+    "Transport",
+    "Entertainment",
+    "Bills",
+    "Shopping",
+    "Other"
+  ],
+  "budgets": {
+    "Food": 2000.0,
+    "Transport": 1300.0,
+    "Entertainment": 1000.0,
+    "Bills": 2400.0,
+    "Shopping": 1700.0,
+    "Other": 1600.0
+  }
+}
